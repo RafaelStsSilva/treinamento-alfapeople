@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\AlfaPeople\\PluginRest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9F46789-79D4-477C-8284-F7723D324287}|PluginRest\\PluginRest.csproj|c:\\projetos\\alfapeople\\pluginrest\\pluginrest\\calculopedidovalortotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9F46789-79D4-477C-8284-F7723D324287}|PluginRest\\PluginRest.csproj|solutionrelative:pluginrest\\calculopedidovalortotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9F46789-79D4-477C-8284-F7723D324287}|PluginRest\\PluginRest.csproj|C:\\Projetos\\AlfaPeople\\PluginRest\\pluginrest\\itenspedidosubtotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9F46789-79D4-477C-8284-F7723D324287}|PluginRest\\PluginRest.csproj|solutionrelative:pluginrest\\itenspedidosubtotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9F46789-79D4-477C-8284-F7723D324287}|PluginRest\\PluginRest.csproj|C:\\Projetos\\AlfaPeople\\PluginRest\\pluginrest\\verificapedidoaberto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9F46789-79D4-477C-8284-F7723D324287}|PluginRest\\PluginRest.csproj|solutionrelative:pluginrest\\verificapedidoaberto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalculoPedidoValorTotal.cs",
+              "DocumentMoniker": "C:\\Projetos\\AlfaPeople\\PluginRest\\PluginRest\\CalculoPedidoValorTotal.cs",
+              "RelativeDocumentMoniker": "PluginRest\\CalculoPedidoValorTotal.cs",
+              "ToolTip": "C:\\Projetos\\AlfaPeople\\PluginRest\\PluginRest\\CalculoPedidoValorTotal.cs",
+              "RelativeToolTip": "PluginRest\\CalculoPedidoValorTotal.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAwBIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:02:23.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VerificaPedidoAberto.cs",
+              "DocumentMoniker": "C:\\Projetos\\AlfaPeople\\PluginRest\\PluginRest\\VerificaPedidoAberto.cs",
+              "RelativeDocumentMoniker": "PluginRest\\VerificaPedidoAberto.cs",
+              "ToolTip": "C:\\Projetos\\AlfaPeople\\PluginRest\\PluginRest\\VerificaPedidoAberto.cs",
+              "RelativeToolTip": "PluginRest\\VerificaPedidoAberto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:14:44.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItensPedidoSubTotal.cs",
+              "DocumentMoniker": "C:\\Projetos\\AlfaPeople\\PluginRest\\PluginRest\\ItensPedidoSubTotal.cs",
+              "RelativeDocumentMoniker": "PluginRest\\ItensPedidoSubTotal.cs",
+              "ToolTip": "C:\\Projetos\\AlfaPeople\\PluginRest\\PluginRest\\ItensPedidoSubTotal.cs",
+              "RelativeToolTip": "PluginRest\\ItensPedidoSubTotal.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwEQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:52:49.913Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Arquivos de Build e Dependências (comuns em projetos VSPAC CLI)
+bin
+obj
+.user
+.suo
+.vspscc
+.vssscc
+project.lock.json
+
+# Diretórios de Solução (Arquivos temporários ou de ambiente)
+# Isso ignora o diretório gerado pelo pac solution export (solução gerenciada ou descompactada)
+# Ajuste conforme o nome da sua pasta de descompactação.
+ExtractedSolution
+ManagedSolution
+
+# Arquivos temporários do PAC CLI  Power Apps CLI
+.paconfig
+.devconfig
+
+# Arquivos de Ferramentas  Logs
+.log
+.err
+.bak
+.tmp
+
+# Arquivos de Configuração de Segurança (NÃO DEVEM SER VERSIONADOS)
+connectionstrings
